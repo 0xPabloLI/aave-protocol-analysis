@@ -93,7 +93,7 @@
     "knip": "6.49.0",
     "lint-staged": "17.6.3",
     "prettier": "3.10.1",
-    "syncpack": "15.3.3",
+    "syncpack": "15.3.4",
     "ts-prune": "0.10.3",
     "tsx": "4.23.15",
     "typescript": "5.9.3",
