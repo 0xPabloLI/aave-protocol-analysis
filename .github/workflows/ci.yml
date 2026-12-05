@@ -30,7 +30,7 @@ jobs:
     # the side-data write path's SQL unverified in the enforced path (AAV-1339).
     services:
       postgres:
-        image: postgres:16-alpine
+        image: postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
         env:
           POSTGRES_USER: postgres
           POSTGRES_PASSWORD: postgres
