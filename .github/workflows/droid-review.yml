@@ -24,7 +24,7 @@ jobs:
         with:
           fetch-depth: 1
       - name: Run Droid Auto Review
-        uses: Factory-AI/droid-action@260eac443df653198ed70e9ea9d32980cfabde23 # main
+        uses: Factory-AI/droid-action@8e10ccd7dc5f31972483e348fcffbad46385476a # main
         with:
           factory_api_key: ${{ secrets.FACTORY_API_KEY }}
           automatic_review: true
